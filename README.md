@@ -42,3 +42,5 @@ Place the robot in the start square, tap **Aim** in Sphero Edu and point the blu
 | Sprint3_Agility_Design_Document.docx | System Design Document |
 | Agility_Flowchart.drawio / .png | Flowchart made in draw.io |
 | Agility_Gantt.png | Gantt chart |
+| Agility.png | Live Sensor Data from our test run |
+| Agility_Run_Video.mp4 | Video of our test run |
